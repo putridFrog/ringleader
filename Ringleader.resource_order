@@ -1,8 +1,15 @@
 {
   "FolderOrderSettings":[
-    {"name":"sprites","order":3,"path":"folders/sprites.yy",},
     {"name":"objects","order":2,"path":"folders/objects.yy",},
+    {"name":"Game Objects","order":3,"path":"folders/objects/Game Objects.yy",},
+    {"name":"Fighting Objects","order":4,"path":"folders/objects/Fighting Objects.yy",},
+    {"name":"PlayerObjects","order":2,"path":"folders/objects/PlayerObjects.yy",},
     {"name":"rooms","order":1,"path":"folders/rooms.yy",},
+    {"name":"sprites","order":3,"path":"folders/sprites.yy",},
+    {"name":"PlayerSprites","order":1,"path":"folders/sprites/PlayerSprites.yy",},
   ],
-  "ResourceOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"s_playerPunch","order":1,"path":"sprites/s_playerPunch/s_playerPunch.yy",},
+    {"name":"s_playerWalk","order":2,"path":"sprites/s_playerWalk/s_playerWalk.yy",},
+  ],
 }

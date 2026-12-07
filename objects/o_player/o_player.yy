@@ -6,8 +6,8 @@
   "name":"o_player",
   "overriddenProperties":[],
   "parent":{
-    "name":"objects",
-    "path":"folders/objects.yy",
+    "name":"PlayerObjects",
+    "path":"folders/objects/PlayerObjects.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -27,7 +27,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"s_playerIdle",
+    "path":"sprites/s_playerIdle/s_playerIdle.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
