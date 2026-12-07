@@ -1,5 +1,6 @@
 {
   "FolderOrderSettings":[
+    {"name":"sprites","order":3,"path":"folders/sprites.yy",},
     {"name":"objects","order":2,"path":"folders/objects.yy",},
     {"name":"rooms","order":1,"path":"folders/rooms.yy",},
   ],
