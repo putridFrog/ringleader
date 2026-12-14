@@ -9,7 +9,11 @@
     {"name":"PlayerSprites","order":1,"path":"folders/sprites/PlayerSprites.yy",},
   ],
   "ResourceOrderSettings":[
+    {"name":"o_continue","order":1,"path":"objects/o_continue/o_continue.yy",},
+    {"name":"o_ghost","order":1,"path":"objects/o_ghost/o_ghost.yy",},
+    {"name":"s_continue","order":3,"path":"sprites/s_continue/s_continue.yy",},
     {"name":"s_playerPunch","order":1,"path":"sprites/s_playerPunch/s_playerPunch.yy",},
     {"name":"s_playerWalk","order":2,"path":"sprites/s_playerWalk/s_playerWalk.yy",},
+    {"name":"s_punchBtn","order":2,"path":"sprites/s_punchBtn/s_punchBtn.yy",},
   ],
 }
